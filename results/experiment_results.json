@@ -1,0 +1,162 @@
+{
+  "aggregate": {
+    "RBAC": {
+      "FAR": {
+        "mean": 0.5029268292682927,
+        "std": 0.0
+      },
+      "FRR": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "accuracy": {
+        "mean": 0.9618853974121995,
+        "std": 1.1102230246251565e-16
+      },
+      "precision": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "recall": {
+        "mean": 0.4970731707317073,
+        "std": 0.0
+      },
+      "F1": {
+        "mean": 0.6640599543825351,
+        "std": 0.0
+      },
+      "latency": {
+        "mean_us": 2.693886181146026,
+        "p95_us": 4.462
+      },
+      "per_scenario": {
+        "credential": {
+          "blocked_share": 0.08,
+          "granted": 460.0
+        },
+        "brute": {
+          "blocked_share": 0.65,
+          "granted": 350.0
+        },
+        "hijack": {
+          "blocked_share": 0.4,
+          "granted": 420.0
+        },
+        "insider": {
+          "blocked_share": 0.5,
+          "granted": 600.0
+        },
+        "escalation": {
+          "blocked_share": 0.6685714285714286,
+          "granted": 232.0
+        }
+      }
+    },
+    "ABAC": {
+      "FAR": {
+        "mean": 0.14,
+        "std": 0.0
+      },
+      "FRR": {
+        "mean": 0.002,
+        "std": 0.0
+      },
+      "accuracy": {
+        "mean": 0.9875415896487987,
+        "std": 1.1102230246251565e-16
+      },
+      "precision": {
+        "mean": 0.9724214009928296,
+        "std": 0.0
+      },
+      "recall": {
+        "mean": 0.86,
+        "std": 0.0
+      },
+      "F1": {
+        "mean": 0.9127621019932695,
+        "std": 0.0
+      },
+      "latency": {
+        "mean_us": 2.687046462107209,
+        "p95_us": 4.054
+      },
+      "per_scenario": {
+        "credential": {
+          "blocked_share": 0.9099999999999999,
+          "granted": 45.0
+        },
+        "brute": {
+          "blocked_share": 0.9399999999999998,
+          "granted": 60.0
+        },
+        "hijack": {
+          "blocked_share": 0.8714285714285716,
+          "granted": 90.0
+        },
+        "insider": {
+          "blocked_share": 0.7916666666666666,
+          "granted": 250.0
+        },
+        "escalation": {
+          "blocked_share": 0.8157142857142856,
+          "granted": 129.0
+        }
+      }
+    },
+    "HYBRID": {
+      "FAR": {
+        "mean": 0.07951219512195122,
+        "std": 0.0
+      },
+      "FRR": {
+        "mean": 0.0125,
+        "std": 0.0
+      },
+      "accuracy": {
+        "mean": 0.9824214417744915,
+        "std": 1.1102230246251565e-16
+      },
+      "precision": {
+        "mean": 0.8579222550579677,
+        "std": 0.0
+      },
+      "recall": {
+        "mean": 0.9204878048780488,
+        "std": 0.0
+      },
+      "F1": {
+        "mean": 0.8881044828803388,
+        "std": 0.0
+      },
+      "latency": {
+        "mean_us": 2.6781938262476896,
+        "p95_us": 3.592
+      },
+      "per_scenario": {
+        "credential": {
+          "blocked_share": 0.9339999999999999,
+          "granted": 33.0
+        },
+        "brute": {
+          "blocked_share": 0.96,
+          "granted": 40.0
+        },
+        "hijack": {
+          "blocked_share": 0.8942857142857144,
+          "granted": 74.0
+        },
+        "insider": {
+          "blocked_share": 0.8766666666666667,
+          "granted": 148.0
+        },
+        "escalation": {
+          "blocked_share": 0.9557142857142857,
+          "granted": 31.0
+        }
+      }
+    },
+    "sessions_5000_s": 0.14275582940000078
+  },
+  "n_runs": 5
+}
